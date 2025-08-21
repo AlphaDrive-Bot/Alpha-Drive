@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlphaDrive – מורה פרטי</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header copied from index -->
+  <header class="main-header">
+    <div class="header-inner">
+      <div class="menu-toggle" id="menuToggle">
+        <!-- Two bars for mobile menu -->
+        <span></span>
+        <span></span>
+      </div>
+      <div class="site-logo">
+        <img src="images/logo.png" alt="AlphaDrive Logo">
+      </div>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html#hero">בית</a></li>
+          <li><a href="index.html#products">מוצרים</a></li>
+          <li><a href="index.html#assistant">סוכן</a></li>
+          <li><a href="index.html#trainings">הדרכות</a></li>
+          <li><a href="index.html#contact">צור קשר</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- Hero section for teacher -->
+  <section class="product-hero" style="background-image:url('images/product_teacher.jpg');">
+    <div class="hero-overlay"></div>
+    <div class="product-hero-content">
+      <h1>מורה פרטי</h1>
+    </div>
+  </section>
+  <!-- Product content -->
+  <section class="product-content">
+    <h2>על המוצר</h2>
+    <p>המערכת למורה פרטי מאפשרת לך לנהל את כל השיעורים במקום אחד – קביעת זמני שיעורים, מעקב אחר התקדמות התלמידים, ניהול תשלומים והפקת דוחות. בעזרת אלגוריתמים חכמים תוכל לייעל את הלו"ז ולתת לכל תלמיד את תשומת הלב המגיעה לו.</p>
+    <div class="video-upload">
+      <h3>העלאת סרטון הדגמה</h3>
+      <input type="file" accept="video/*">
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer>
+    כל הזכויות שמורות © AlphaDrive 2025
+  </footer>
+  <!-- Scripts for menu toggle -->
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('mainNav');
+    menuToggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlphaDrive – סליקת אשראי</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="header-inner">
+      <div class="menu-toggle" id="menuToggle"><span></span><span></span></div>
+      <div class="site-logo"><img src="images/logo.png" alt="AlphaDrive Logo"></div>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html#hero">בית</a></li>
+          <li><a href="index.html#products">מוצרים</a></li>
+          <li><a href="index.html#assistant">סוכן</a></li>
+          <li><a href="index.html#trainings">הדרכות</a></li>
+          <li><a href="index.html#contact">צור קשר</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="product-hero" style="background-image:url('images/product_credit.jpg');">
+    <div class="hero-overlay"></div>
+    <div class="product-hero-content">
+      <h1>סליקת אשראי</h1>
+    </div>
+  </section>
+  <section class="product-content">
+    <h2>על המערכת</h2>
+    <p>מערכת סליקת האשראי של AlphaDrive מאפשרת קבלת תשלומים בצורה בטוחה ונוחה תוך תמיכה בכל כרטיסי האשראי, עם דיווחים אוטומטיים ונתונים בזמן אמת.</p>
+    <div class="video-upload">
+      <h3>העלאת סרטון הדגמה</h3>
+      <input type="file" accept="video/*">
+    </div>
+  </section>
+  <footer>
+    כל הזכויות שמורות © AlphaDrive 2025
+  </footer>
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('mainNav');
+    menuToggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

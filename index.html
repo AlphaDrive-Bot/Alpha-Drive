@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlphaDrive - מערכת ניהול שיעורי נהיגה</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header with centered navigation and logo -->
+  <header class="main-header">
+    <div class="header-inner">
+      <!-- Mobile menu toggle (hamburger) -->
+      <div class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+      </div>
+      <!-- Logo -->
+      <div class="site-logo">
+        <img src="images/logo.png" alt="AlphaDrive Logo">
+      </div>
+      <!-- Main navigation -->
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="#hero">בית</a></li>
+          <li><a href="#products">מוצרים</a></li>
+          <li><a href="#assistant">סוכן</a></li>
+          <li><a href="#trainings">הדרכות</a></li>
+          <li><a href="#contact">צור קשר</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-slide" style="background-image:url('images/hero1.jpg');"></div>
+    <div class="hero-slide" style="background-image:url('images/hero2.jpg');"></div>
+    <div class="hero-slide" style="background-image:url('images/hero3.jpg');"></div>
+    <div class="hero-content">
+      <h1>כל מה שצריך לניהול שיעורי נהיגה <span class="highlight">במערכת אחת</span></h1>
+      <p>AlphaDrive מציעה פתרונות מבוססי בינה מלאכותית לניהול שיעורי נהיגה, מורים ובתי ספר.</p>
+      <div class="btn-group">
+        <a href="#products" class="btn btn-primary">למוצרים</a>
+        <a href="#assistant" class="btn btn-outline">לסוכן</a>
+        <a href="#trainings" class="btn btn-outline">להדרכות</a>
+      </div>
+    </div>
+  </section>
+  <!-- Assistant Section -->
+  <section class="assistant-section" id="assistant">
+    <h2>סוכן וירטואלי</h2>
+    <p>שוחחו עם הסוכן שלנו לכל שאלה או התייעצות בבינה מלאכותית.</p>
+    <iframe id="chat-frame" src="https://alphadrive-bot.github.io/my-chat-site/" allow="microphone;">דפדפן לא תומך במסגרת זו.</iframe>
+  </section>
+  <!-- Products Section -->
+  <section class="products-section" id="products">
+    <h2>המוצרים שלנו</h2>
+    <div class="products-large">
+      <!-- Teacher -->
+      <a href="teacher.html" class="product-tile" style="background-image:url('images/product_teacher.jpg');">
+        <span class="overlay"></span>
+        <div class="content">
+          <h3>מורה פרטי</h3>
+          <p>ניהול מלא של שיעורי נהיגה למורה פרטי – קביעת שיעורים, מעקב תלמידים והפקת דוחות.</p>
+          <span class="view-btn">לצפיה</span>
+        </div>
+      </a>
+      <!-- Schools -->
+      <a href="schools.html" class="product-tile" style="background-image:url('images/product_schools.jpg');">
+        <span class="overlay"></span>
+        <div class="content">
+          <h3>בתי ספר</h3>
+          <p>פתרון שלם לניהול בתי ספר לנהיגה – ניהול צי רכבים, תלמידים, מורים ותשלומים.</p>
+          <span class="view-btn">לצפיה</span>
+        </div>
+      </a>
+      <!-- Office -->
+      <a href="office.html" class="product-tile" style="background-image:url('images/product_office.jpg');">
+        <span class="overlay"></span>
+        <div class="content">
+          <h3>משרד בית ספר</h3>
+          <p>משרד דיגיטלי מתקדם לארגון מסמכים, אוטומציה ותיאום בין צוותים.</p>
+          <span class="view-btn">לצפיה</span>
+        </div>
+      </a>
+      <!-- Motorcycles -->
+      <a href="motorcycles.html" class="product-tile" style="background-image:url('images/product_motorcycles.jpg');">
+        <span class="overlay"></span>
+        <div class="content">
+          <h3>אופנועים</h3>
+          <p>מערכת לניהול שיעורים וצי אופנועים, תיאומים ומבחנים.</p>
+          <span class="view-btn">לצפיה</span>
+        </div>
+      </a>
+      <!-- Student App -->
+      <a href="student.html" class="product-tile" style="background-image:url('images/product_student.jpg');">
+        <span class="overlay"></span>
+        <div class="content">
+          <h3>אפליקציה לתלמיד <span class="ai-badge">AI</span></h3>
+          <p>אפליקציה חכמה לניהול שיעורים, מעקב והודעות אישיות.</p>
+          <span class="view-btn">לצפיה</span>
+        </div>
+      </a>
+      <!-- Demonstration -->
+      <a href="demonstration.html" class="product-tile" style="background-image:url('images/product_demonstration.jpg');">
+        <span class="overlay"></span>
+        <div class="content">
+          <h3>אמצעי המחשה</h3>
+          <p>סימולטורים ואמצעים מתקדמים ללימוד תיאוריה והדמיות.</p>
+          <span class="view-btn">לצפיה</span>
+        </div>
+      </a>
+      <!-- Manager App -->
+      <a href="manager.html" class="product-tile" style="background-image:url('images/product_manager_app.jpg');">
+        <span class="overlay"></span>
+        <div class="content">
+          <h3>מנהל מקצועי</h3>
+          <p>מערכת לניהול מקצועי של מורים, נהגים ותלמידים.</p>
+          <span class="view-btn">לצפיה</span>
+        </div>
+      </a>
+      <!-- Theory App -->
+      <a href="theory.html" class="product-tile" style="background-image:url('images/product_theory.jpg');">
+        <span class="overlay"></span>
+        <div class="content">
+          <h3>אפליקציית תיאוריה</h3>
+          <p>אפליקציה ללימוד וחזרה על חומר התאוריה – תמרורים ושאלות.</p>
+          <span class="view-btn">לצפיה</span>
+        </div>
+      </a>
+    </div>
+    <!-- Small Products -->
+    <div class="products-small">
+      <!-- Credit -->
+      <a href="credit.html" class="product-tile-small" style="background-image:url('images/product_credit.jpg');">
+        <span class="overlay"></span>
+        <div class="content">
+          <h4>סליקת אשראי</h4>
+          <p>פתרון סליקה מהיר ובטוח לכל העסקאות.</p>
+          <span class="view-btn">לצפיה</span>
+        </div>
+      </a>
+      <!-- Accounting -->
+      <a href="accounting.html" class="product-tile-small" style="background-image:url('images/product_accounting.jpg');">
+        <span class="overlay"></span>
+        <div class="content">
+          <h4>הנהלת חשבונות</h4>
+          <p>כלי לניהול כספים, דוחות ומאזנים בצורה פשוטה.</p>
+          <span class="view-btn">לצפיה</span>
+        </div>
+      </a>
+      <!-- Digital Fees -->
+      <a href="fees.html" class="product-tile-small" style="background-image:url('images/product_fees.jpg');">
+        <span class="overlay"></span>
+        <div class="content">
+          <h4>אגרות דיגיטליות</h4>
+          <p>תשלום אגרות ורישיונות באופן דיגיטלי ומאובטח.</p>
+          <span class="view-btn">לצפיה</span>
+        </div>
+      </a>
+      <!-- Manager Small -->
+      <a href="manager.html" class="product-tile-small" style="background-image:url('images/product_manager_small.jpg');">
+        <span class="overlay"></span>
+        <div class="content">
+          <h4>מנהל מקצועי</h4>
+          <p>התנסות מהירה במערכת הניהול המקצועית.</p>
+          <span class="view-btn">לצפיה</span>
+        </div>
+      </a>
+    </div>
+  </section>
+  <!-- Trainings Section -->
+  <section class="trainings-section" id="trainings">
+    <h2>הדרכות</h2>
+    <p>הכירו את כל היכולות של AlphaDrive באמצעות סרטוני הדרכה מפורטים.</p>
+    <a href="#contact" class="btn btn-primary">לצפיה בהדרכות</a>
+  </section>
+  <!-- Footer -->
+  <footer id="contact">
+    כל הזכויות שמורות © AlphaDrive 2025
+  </footer>
+  <!-- Scripts -->
+  <script>
+    // Hero slider logic
+    const slides = document.querySelectorAll('.hero-slide');
+    let current = 0;
+    function showSlide(i) {
+      slides.forEach((s, idx) => {
+        s.style.opacity = (idx === i ? '1' : '0');
+      });
+    }
+    function next() {
+      current = (current + 1) % slides.length;
+      showSlide(current);
+    }
+    showSlide(0);
+    setInterval(next, 7000);
+    // Refresh chat frame on load
+    window.addEventListener('DOMContentLoaded', () => {
+      const frame = document.getElementById('chat-frame');
+      const src = frame.getAttribute('src');
+      frame.setAttribute('src', src + '?t=' + Date.now());
+    });
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('mainNav');
+    menuToggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+    });
+  </script>
+  <!-- Optional content data file -->
+  <script src="content.js"></script>
+</body>
+</html>

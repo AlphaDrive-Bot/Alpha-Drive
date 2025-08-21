@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlphaDrive – אפליקציה לתלמיד</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="header-inner">
+      <div class="menu-toggle" id="menuToggle"><span></span><span></span></div>
+      <div class="site-logo"><img src="images/logo.png" alt="AlphaDrive Logo"></div>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html#hero">בית</a></li>
+          <li><a href="index.html#products">מוצרים</a></li>
+          <li><a href="index.html#assistant">סוכן</a></li>
+          <li><a href="index.html#trainings">הדרכות</a></li>
+          <li><a href="index.html#contact">צור קשר</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="product-hero" style="background-image:url('images/product_student.jpg');">
+    <div class="hero-overlay"></div>
+    <div class="product-hero-content">
+      <h1>אפליקציה לתלמיד</h1>
+    </div>
+  </section>
+  <section class="product-content">
+    <h2>על האפליקציה</h2>
+    <p>אפליקציית התלמיד שלנו מבוססת בינה מלאכותית ומעניקה לכל תלמיד גישה מלאה אל לוח השיעורים, תרגולים וחומרי עזר, הודעות ממורים ומעקב אחר התקדמות. כך תוכלו ללמוד, לתרגל ולהתעדכן בכל רגע נתון.</p>
+    <div class="video-upload">
+      <h3>העלאת סרטון הדגמה</h3>
+      <input type="file" accept="video/*">
+    </div>
+  </section>
+  <footer>
+    כל הזכויות שמורות © AlphaDrive 2025
+  </footer>
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('mainNav');
+    menuToggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
